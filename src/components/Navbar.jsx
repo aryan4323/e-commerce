@@ -17,10 +17,9 @@ const Navbar = ({ cartCount }) => {
     <nav className="bg-gray-900 text-white shadow-md fixed top-0 left-0 w-full z-50">
       <div className="max-w-7xl mx-auto px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-3">
         
-        {/* Logo */}
+    
         <Link to="/" className="text-2xl font-bold text-yellow-500">ShopEase 🛍️</Link>
 
-        {/* Links */}
         <div className="flex flex-wrap gap-4 font-semibold">
           <Link to="/" className="hover:text-yellow-400 transition">Home</Link>
           <Link to="/products" className="hover:text-yellow-400 transition">Products</Link>
@@ -29,7 +28,6 @@ const Navbar = ({ cartCount }) => {
           <Link to="/cart" className="hover:text-yellow-400 transition">Cart ({cartCount})</Link>
         </div>
 
-        {/* Search */}
         <div className="flex flex-1 gap-2 items-center mt-2 sm:mt-0">
           <select
             className="p-2 rounded-l text-black bg-gray-200"

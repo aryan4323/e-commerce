@@ -4,13 +4,13 @@ const Cart = ({ cart, removeFromCart }) => {
   const [quantities, setQuantities] = useState([]);
 
   useEffect(() => {
-    // Initialize quantities for each cart item
+   
     setQuantities(cart.map(() => 1));
   }, [cart]);
 
   const handleQuantityChange = (index, value) => {
     const newQuantities = [...quantities];
-    newQuantities[index] = Math.max(1, value); // Minimum 1
+    newQuantities[index] = Math.max(1, value); 
     setQuantities(newQuantities);
   };
 

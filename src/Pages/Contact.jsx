@@ -11,7 +11,7 @@ const Contact = () => {
   const handleSubmit = (e) => {
     e.preventDefault();
     setSubmitted(true);
-    // Here you can add real backend integration
+
     setForm({ name: "", email: "", message: "" });
   };
 

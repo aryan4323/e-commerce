@@ -18,20 +18,20 @@ const Products = ({ addToCart }) => {
   useEffect(() => {
     setLoading(true);
 
-    // Fetch all products from dummyjson
+   
     fetch("https://dummyjson.com/products?limit=200")
       .then((res) => res.json())
       .then((data) => {
         let products = data.products;
 
-        // Filter by category
+   
         if (categoryFilter && categoryFilter !== "All") {
           products = products.filter((p) =>
             p.category.toLowerCase().includes(categoryFilter.toLowerCase())
           );
         }
 
-        // Filter by search
+     
         if (searchQuery) {
           products = products.filter((p) =>
             p.title.toLowerCase().includes(searchQuery.toLowerCase())
@@ -70,7 +70,7 @@ const Products = ({ addToCart }) => {
         ))}
       </div>
 
-      {/* Pagination */}
+     
       <div className="flex justify-center gap-3">
         {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
           <button
